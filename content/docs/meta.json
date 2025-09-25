@@ -1,0 +1,13 @@
+{
+  "pages": [
+    "index",
+    "blog",
+    "usage",
+    "walrus-sites",
+    "dev-guide",
+    "operator-guide",
+    "design",
+    "glossary",
+    "legal"
+  ]
+}

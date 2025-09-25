@@ -1,0 +1,12 @@
+{
+  "title": "5. Developer guide",
+  "pages": [
+    "index",
+    "components",
+    "dev-operations",
+    "costs",
+    "sui-struct",
+    "data-security",
+    "[5.7 Quilt](../usage/quilt)"
+  ]
+}

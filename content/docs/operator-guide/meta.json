@@ -1,0 +1,15 @@
+{
+  "title": "6. Operator guide",
+  "pages": [
+    "index",
+    "---Aggregator / Publisher---",
+    "aggregator",
+    "auth-publisher",
+    "---Storage node---",
+    "storage-node",
+    "commission-governance",
+    "backup-restore-guide",
+    "---Upload relay---",
+    "upload-relay"
+  ]
+}

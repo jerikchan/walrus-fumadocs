@@ -1,0 +1,13 @@
+{
+  "title": "2. Dev Blog",
+  "pages": [
+    "index",
+    "00_intro",
+    "01_announcing_walrus",
+    "02_devnet_update",
+    "03_whitepaper",
+    "04_testnet_update",
+    "05_testnet_redeployment",
+    "06_mainnet"
+  ]
+}

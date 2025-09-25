@@ -1,0 +1,21 @@
+{
+  "title": "3. Usage",
+  "pages": [
+    "index",
+    "started",
+    "---Setup---",
+    "setup",
+    "networks",
+    "---Interacting with Walrus---",
+    "interacting",
+    "client-cli",
+    "json-api",
+    "web-api",
+    "sdks",
+    "---Additional Guides---",
+    "stake",
+    "quilt",
+    "examples",
+    "troubleshooting"
+  ]
+}

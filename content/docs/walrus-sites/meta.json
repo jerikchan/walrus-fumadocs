@@ -1,0 +1,30 @@
+{
+  "title": "4. Walrus Sites",
+  "pages": [
+    "index",
+    "intro",
+    "---Your first Walrus Site---",
+    "tutorial",
+    "tutorial-install",
+    "tutorial-publish",
+    "tutorial-suins",
+    "---Advanced functionality---",
+    "advanced",
+    "commands",
+    "builder-config",
+    "routing",
+    "linking",
+    "redirects",
+    "ci-cd",
+    "ci-cd-gh-secrets-vars",
+    "ci-cd-gh-workflow",
+    "---Technical overview---",
+    "overview",
+    "portal",
+    "bring-your-own-domain",
+    "authentication",
+    "avoid-duplicate-content-seo",
+    "restrictions",
+    "privacy"
+  ]
+}

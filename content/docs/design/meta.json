@@ -1,0 +1,17 @@
+{
+  "title": "7. Design",
+  "pages": [
+    "index",
+    "objectives_use_cases",
+    "---Overview---",
+    "overview",
+    "architecture",
+    "encoding",
+    "---Operations---",
+    "operations",
+    "operations-sui",
+    "operations-off-chain",
+    "properties",
+    "future"
+  ]
+}
