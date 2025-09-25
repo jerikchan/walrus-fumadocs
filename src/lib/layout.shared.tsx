@@ -1,11 +1,7 @@
 import type { BaseLayoutProps } from "fumadocs-ui/layouts/shared";
 
 /**
- * Shared layout configurations
- *
- * you can customise layouts individually from:
- * Home Layout: app/(home)/layout.tsx
- * Docs Layout: app/docs/layout.tsx
+ * Shared layout configuration for the Walrus documentation site.
  */
 export function baseOptions(): BaseLayoutProps {
   return {
@@ -17,7 +13,6 @@ export function baseOptions(): BaseLayoutProps {
         </>
       ),
     },
-    // see https://fumadocs.dev/docs/ui/navigation/links
     links: [],
   };
 }
